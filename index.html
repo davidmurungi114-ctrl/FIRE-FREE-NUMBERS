@@ -3,21 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIRE FREE NUMBERS - By PROFESSOR COOLGUY</title>
+<title>🔥 FIRE FREE NUMBERS - By PROFESSOR COOLGUY</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#120000;color:#fff;min-height:100vh}
-.top{height:60px;border:1px solid #ff4500;border-radius:15px;margin:15px;display:flex;align-items:center;justify-content:center;font-weight:900}
-.center{text-align:center;padding:15px}
-.center h1{font-size:30px}
+body{background:#120000;color:#fff;min-height:100vh;padding-bottom:20px}
+.top{height:60px;border:1px solid #ff4500;border-radius:15px;margin:15px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;background:#1a0500}
+.center{text-align:center;padding:10px 15px}
+.center h1{font-size:32px;line-height:1.2}
 .center h1 span{color:#ff4500}
 .center p{color:#ffb199;margin-top:8px;font-size:14px}
-.card{margin:20px;border:1px solid #ff4500;border-radius:20px;padding:20px;background:#1a0500;box-shadow:0 0 25px rgba(255,69,0,.35)}
-.card label{color:#ff8c00;font-weight:bold;letter-spacing:2px;font-size:13px}
-.card input,.card select{width:100%;margin-top:12px;padding:17px;border-radius:15px;border:1px solid #ff4500;background:#0a0000;color:#fff;font-size:16px;outline:none}
+.badge{width:fit-content;margin:10px auto;border:1px solid #00e676;border-radius:30px;padding:8px 18px;color:#00e676;font-weight:900;font-size:12px}
+.search{margin:15px;width:calc(100% - 30px);padding:16px;border-radius:15px;border:1px solid #ff4500;background:#0a0000;color:#fff;font-size:16px;outline:none}
+.count{text-align:center;color:#00e676;font-weight:900;font-size:13px}
+.card{margin:10px 15px;border:1px solid #ff4500;border-radius:18px;padding:16px;background:#1a0500;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.card b{font-size:17px}.card small{color:#ffb199}.card span{color:#ff4500;font-size:22px}
+.flag{font-size:30px;margin-right:12px}
+.box{margin:20px;border:1px solid #ff4500;border-radius:20px;padding:20px;background:#1a0500;box-shadow:0 0 25px rgba(255,69,0,.35);text-align:center}
+.box label{color:#ff8c00;font-weight:bold;letter-spacing:2px;font-size:13px;display:block;text-align:left}
+.box input,.box select{width:100%;margin-top:12px;padding:17px;border-radius:15px;border:1px solid #ff4500;background:#0a0000;color:#fff;font-size:16px;outline:none}
 .verify{width:100%;margin-top:15px;padding:18px;border:none;border-radius:15px;background:linear-gradient(90deg,#ff4500,#ff0000);color:#fff;font-size:18px;font-weight:900;cursor:pointer}
-.card small{display:block;text-align:center;color:#ffb199;margin-top:15px;font-size:13px}
-.wa{display:block;margin:20px;padding:18px;text-align:center;background:#00e676;color:#fff;text-decoration:none;font-weight:900;border-radius:50px}
+.box small{display:block;text-align:center;color:#ffb199;margin-top:15px;font-size:13px}
+.wa{display:block;margin:20px;padding:18px;text-align:center;background:#00e676;color:#fff;text-decoration:none;font-weight:900;border-radius:50px;font-size:16px}
 .footer{margin-top:20px;border-top:1px solid #ff4500;padding:20px;text-align:center;color:#ffb199;font-size:12px}
 .footer b{color:#fff}
 </style>
@@ -28,30 +34,65 @@ body{background:#120000;color:#fff;min-height:100vh}
 <h1>🔥 YOUR GATEWAY TO<br><span>FREE NUMBERS</span></h1>
 <p>Select your country. Created by PROFESSOR COOLGUY TECH WRLD</p>
 </div>
-<div class="card">
+<div class="badge">🟢 200+ COUNTRIES • TAP ANY COUNTRY</div>
+<input class="search" id="search" placeholder="🔍 Search country... e.g Uganda, Kenya, USA" oninput="render()">
+<div class="count" id="count"></div>
+<div id="list"></div>
+<div class="box">
 <label>SELECT YOUR COUNTRY</label>
-<select id="country">
-<option value="">-- Choose Country --</option>
-<option>Afghanistan</option><option>Albania</option><option>Algeria</option><option>Andorra</option><option>Angola</option><option>Antigua and Barbuda</option><option>Argentina</option><option>Armenia</option><option>Australia</option><option>Austria</option><option>Azerbaijan</option><option>Bahamas</option><option>Bahrain</option><option>Bangladesh</option><option>Barbados</option><option>Belarus</option><option>Belgium</option><option>Belize</option><option>Benin</option><option>Bhutan</option><option>Bolivia</option><option>Bosnia and Herzegovina</option><option>Botswana</option><option>Brazil</option><option>Brunei</option><option>Bulgaria</option><option>Burkina Faso</option><option>Burundi</option><option>Cambodia</option><option>Cameroon</option><option>Canada</option><option>Cape Verde</option><option>Central African Republic</option><option>Chad</option><option>Chile</option><option>China</option><option>Colombia</option><option>Comoros</option><option>Congo</option><option>Costa Rica</option><option>Croatia</option><option>Cuba</option><option>Cyprus</option><option>Czech Republic</option><option>Denmark</option><option>Djibouti</option><option>Dominica</option><option>Dominican Republic</option><option>Ecuador</option><option>Egypt</option><option>El Salvador</option><option>Equatorial Guinea</option><option>Eritrea</option><option>Estonia</option><option>Eswatini</option><option>Ethiopia</option><option>Fiji</option><option>Finland</option><option>France</option><option>Gabon</option><option>Gambia</option><option>Georgia</option><option>Germany</option><option>Ghana</option><option>Greece</option><option>Grenada</option><option>Guatemala</option><option>Guinea</option><option>Guinea-Bissau</option><option>Guyana</option><option>Haiti</option><option>Honduras</option><option>Hungary</option><option>Iceland</option><option>India</option><option>Indonesia</option><option>Iran</option><option>Iraq</option><option>Ireland</option><option>Israel</option><option>Italy</option><option>Jamaica</option><option>Japan</option><option>Jordan</option><option>Kazakhstan</option><option>Kenya</option><option>Kiribati</option><option>Kuwait</option><option>Kyrgyzstan</option><option>Laos</option><option>Latvia</option><option>Lebanon</option><option>Lesotho</option><option>Liberia</option><option>Libya</option><option>Liechtenstein</option><option>Lithuania</option><option>Luxembourg</option><option>Madagascar</option><option>Malawi</option><option>Malaysia</option><option>Maldives</option><option>Mali</option><option>Malta</option><option>Marshall Islands</option><option>Mauritania</option><option>Mauritius</option><option>Mexico</option><option>Micronesia</option><option>Moldova</option><option>Monaco</option><option>Mongolia</option><option>Montenegro</option><option>Morocco</option><option>Mozambique</option><option>Myanmar</option><option>Namibia</option><option>Nauru</option><option>Nepal</option><option>Netherlands</option><option>New Zealand</option><option>Nicaragua</option><option>Niger</option><option>Nigeria</option><option>North Korea</option><option>North Macedonia</option><option>Norway</option><option>Oman</option><option>Pakistan</option><option>Palau</option><option>Palestine</option><option>Panama</option><option>Papua New Guinea</option><option>Paraguay</option><option>Peru</option><option>Philippines</option><option>Poland</option><option>Portugal</option><option>Qatar</option><option>Romania</option><option>Russia</option><option>Rwanda</option><option>Saint Kitts and Nevis</option><option>Saint Lucia</option><option>Saint Vincent</option><option>Samoa</option><option>San Marino</option><option>Sao Tome and Principe</option><option>Saudi Arabia</option><option>Senegal</option><option>Serbia</option><option>Seychelles</option><option>Sierra Leone</option><option>Singapore</option><option>Slovakia</option><option>Slovenia</option><option>Solomon Islands</option><option>Somalia</option><option>South Africa</option><option>South Korea</option><option>South Sudan</option><option>Spain</option><option>Sri Lanka</option><option>Sudan</option><option>Suriname</option><option>Sweden</option><option>Switzerland</option><option>Syria</option><option>Taiwan</option><option>Tajikistan</option><option>Tanzania</option><option>Thailand</option><option>Togo</option><option>Tonga</option><option>Trinidad and Tobago</option><option>Tunisia</option><option>Turkey</option><option>Turkmenistan</option><option>Tuvalu</option><option>Uganda</option><option>Ukraine</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>Uruguay</option><option>Uzbekistan</option><option>Vanuatu</option><option>Vatican City</option><option>Venezuela</option><option>Vietnam</option><option>Yemen</option><option>Zambia</option><option>Zimbabwe</option>
-</select>
-<label style="margin-top:15px;display:block">ACCESS CODE</label>
+<select id="country"><option value="">-- Choose Country --</option></select>
+<label style="margin-top:15px">ACCESS CODE</label>
 <input id="code" type="text" placeholder="Enter your access code">
 <button class="verify" onclick="checkCode()">EXPLORE NUMBERS →</button>
 <small>Don't have a code? Contact us on WhatsApp.</small>
-<p id="msg" style="text-align:center;margin-top:10px"></p>
+<p id="msg" style="text-align:center;margin-top:10px;font-weight:700"></p>
 </div>
-<a class="wa" href="https://chat.whatsapp.com/HLgZidpST9SKeOj11kQUPR?s=sw&p=a&iam=2" target="_blank">💬 CONTACT US ON WHATSAPP</a>
-<div class="footer">🔥 <b>FIRE FREE NUMBERS</b><br>BY PROFESSOR COOLGUY TECH WRLD<br><br>VERSION 1.0 · © 2026 ALL RIGHTS RESERVED</div>
+<a class="wa" href="#" onclick="contactUs();return false;">💬 CONTACT US ON WHATSAPP</a>
+<div class="footer">🔥 <b>FIRE FREE NUMBERS</b><br>BY PROFESSOR COOLGUY TECH WRLD<br>WhatsApp: +256750765838<br><br>VERSION 4.0 • © 2026 ALL RIGHTS RESERVED</div>
 <script>
+// ================= TOP SETTINGS =================
+const MY_NUMBER = "256750765838";
+const MY_CODES = ["FIRE123","COOLGUY2026","COOL123","UGANDA1"];
+
+// SAFE SCARY-STYLE MESSAGE - TAP COUNTRY
+const MESSAGE_COUNTRY = "😈🔥 WELCOME TO THE DARK SIDE - FIRE FREE NUMBERS 🔥😈\n\n🐺 You have entered PROFESSOR COOLGUY's HQ\n🌍 You chose: {flag} {country}\n💀 Only serious people enter here\n🙏 Boss, I want a number for {country}\n✅ I have my access code ready\n⏰ Reply fast boss, I am waiting!\n\nPROFESSOR COOLGUY TECH WRLD - +256750765838 🔥";
+
+// SAFE MESSAGE - TAP CONTACT US
+const MESSAGE_CONTACT = "😈🔥 HELLO PROFESSOR COOLGUY 🔥😈\n\n🐺 I am from FIRE FREE NUMBERS website\n💬 Boss, I want to contact you\n❓ I don't have an access code yet\n🙏 Please give me ACCESS CODE boss\n🌍 I want to know which countries are available\n⏰ Please reply fast!\n\nPROFESSOR COOLGUY TECH WRLD - +256750765838 🔥";
+
+const COUNTRIES = [
+["🇦🇫","Afghanistan"],["🇦🇱","Albania"],["🇩🇿","Algeria"],["🇦🇩","Andorra"],["🇦🇴","Angola"],["🇦🇬","Antigua and Barbuda"],["🇦🇷","Argentina"],["🇦🇲","Armenia"],["🇦🇺","Australia"],["🇦🇹","Austria"],["🇦🇿","Azerbaijan"],["🇧🇸","Bahamas"],["🇧🇭","Bahrain"],["🇧🇩","Bangladesh"],["🇧🇧","Barbados"],["🇧🇾","Belarus"],["🇧🇪","Belgium"],["🇧🇿","Belize"],["🇧🇯","Benin"],["🇧🇹","Bhutan"],["🇧🇴","Bolivia"],["🇧🇦","Bosnia and Herzegovina"],["🇧🇼","Botswana"],["🇧🇷","Brazil"],["🇧🇳","Brunei"],["🇧🇬","Bulgaria"],["🇧🇫","Burkina Faso"],["🇧🇮","Burundi"],["🇰🇭","Cambodia"],["🇨🇲","Cameroon"],["🇨🇦","Canada"],["🇨🇻","Cape Verde"],["🇨🇫","Central African Republic"],["🇹🇩","Chad"],["🇨🇱","Chile"],["🇨🇳","China"],["🇨🇴","Colombia"],["🇰🇲","Comoros"],["🇨🇬","Congo"],["🇨🇷","Costa Rica"],["🇭🇷","Croatia"],["🇨🇺","Cuba"],["🇨🇾","Cyprus"],["🇨🇿","Czech Republic"],["🇩🇰","Denmark"],["🇩🇯","Djibouti"],["🇩🇲","Dominica"],["🇩🇴","Dominican Republic"],["🇪🇨","Ecuador"],["🇪🇬","Egypt"],["🇸🇻","El Salvador"],["🇬🇶","Equatorial Guinea"],["🇪🇷","Eritrea"],["🇪🇪","Estonia"],["🇸🇿","Eswatini"],["🇪🇹","Ethiopia"],["🇫🇯","Fiji"],["🇫🇮","Finland"],["🇫🇷","France"],["🇬🇦","Gabon"],["🇬🇲","Gambia"],["🇬🇪","Georgia"],["🇩🇪","Germany"],["🇬🇭","Ghana"],["🇬🇷","Greece"],["🇬🇩","Grenada"],["🇬🇹","Guatemala"],["🇬🇳","Guinea"],["🇬🇼","Guinea-Bissau"],["🇬🇾","Guyana"],["🇭🇹","Haiti"],["🇭🇳","Honduras"],["🇭🇺","Hungary"],["🇮🇸","Iceland"],["🇮🇳","India"],["🇮🇩","Indonesia"],["🇮🇷","Iran"],["🇮🇶","Iraq"],["🇮🇪","Ireland"],["🇮🇱","Israel"],["🇮🇹","Italy"],["🇯🇲","Jamaica"],["🇯🇵","Japan"],["🇯🇴","Jordan"],["🇰🇿","Kazakhstan"],["🇰🇪","Kenya"],["🇰🇮","Kiribati"],["🇰🇼","Kuwait"],["🇰🇬","Kyrgyzstan"],["🇱🇦","Laos"],["🇱🇻","Latvia"],["🇱🇧","Lebanon"],["🇱🇸","Lesotho"],["🇱🇷","Liberia"],["🇱🇾","Libya"],["🇱🇮","Liechtenstein"],["🇱🇹","Lithuania"],["🇱🇺","Luxembourg"],["🇲🇬","Madagascar"],["🇲🇼","Malawi"],["🇲🇾","Malaysia"],["🇲🇻","Maldives"],["🇲🇱","Mali"],["🇲🇹","Malta"],["🇲🇭","Marshall Islands"],["🇲🇷","Mauritania"],["🇲🇺","Mauritius"],["🇲🇽","Mexico"],["🇫🇲","Micronesia"],["🇲🇩","Moldova"],["🇲🇨","Monaco"],["🇲🇳","Mongolia"],["🇲🇪","Montenegro"],["🇲🇦","Morocco"],["🇲🇿","Mozambique"],["🇲🇲","Myanmar"],["🇳🇦","Namibia"],["🇳🇷","Nauru"],["🇳🇵","Nepal"],["🇳🇱","Netherlands"],["🇳🇿","New Zealand"],["🇳🇮","Nicaragua"],["🇳🇪","Niger"],["🇳🇬","Nigeria"],["🇰🇵","North Korea"],["🇲🇰","North Macedonia"],["🇳🇴","Norway"],["🇴🇲","Oman"],["🇵🇰","Pakistan"],["🇵🇼","Palau"],["🇵🇸","Palestine"],["🇵🇦","Panama"],["🇵🇬","Papua New Guinea"],["🇵🇾","Paraguay"],["🇵🇪","Peru"],["🇵🇭","Philippines"],["🇵🇱","Poland"],["🇵🇹","Portugal"],["🇶🇦","Qatar"],["🇷🇴","Romania"],["🇷🇺","Russia"],["🇷🇼","Rwanda"],["🇰🇳","Saint Kitts and Nevis"],["🇱🇨","Saint Lucia"],["🇻🇨","Saint Vincent and the Grenadines"],["🇼🇸","Samoa"],["🇸🇲","San Marino"],["🇸🇹","Sao Tome and Principe"],["🇸🇦","Saudi Arabia"],["🇸🇳","Senegal"],["🇷🇸","Serbia"],["🇸🇨","Seychelles"],["🇸🇱","Sierra Leone"],["🇸🇬","Singapore"],["🇸🇰","Slovakia"],["🇸🇮","Slovenia"],["🇸🇧","Solomon Islands"],["🇸🇴","Somalia"],["🇿🇦","South Africa"],["🇰🇷","South Korea"],["🇸🇸","South Sudan"],["🇪🇸","Spain"],["🇱🇰","Sri Lanka"],["🇸🇩","Sudan"],["🇸🇷","Suriname"],["🇸🇪","Sweden"],["🇨🇭","Switzerland"],["🇸🇾","Syria"],["🇹🇼","Taiwan"],["🇹🇯","Tajikistan"],["🇹🇿","Tanzania"],["🇹🇭","Thailand"],["🇹🇱","Timor-Leste"],["🇹🇬","Togo"],["🇹🇴","Tonga"],["🇹🇹","Trinidad and Tobago"],["🇹🇳","Tunisia"],["🇹🇷","Turkey"],["🇹🇲","Turkmenistan"],["🇹🇻","Tuvalu"],["🇺🇬","Uganda"],["🇺🇦","Ukraine"],["🇦🇪","United Arab Emirates"],["🇬🇧","United Kingdom"],["🇺🇸","United States"],["🇺🇾","Uruguay"],["🇺🇿","Uzbekistan"],["🇻🇺","Vanuatu"],["🇻🇦","Vatican City"],["🇻🇪","Venezuela"],["🇻🇳","Vietnam"],["🇾🇪","Yemen"],["🇿🇲","Zambia"],["🇿🇼","Zimbabwe"],["🇭🇰","Hong Kong"],["🇲🇴","Macau"],["🇵🇷","Puerto Rico"],["🇽🇰","Kosovo"],["🇪🇭","Western Sahara"],["🇨🇮","Ivory Coast"]
+];
+const sel = document.getElementById('country');
+COUNTRIES.forEach(c=>{ let o=document.createElement('option'); o.textContent=c[0]+" "+c[1]; o.value=c[1]; sel.appendChild(o); });
+function render(){
+  let q=document.getElementById('search').value.toLowerCase();
+  let f=COUNTRIES.filter(x=>x[1].toLowerCase().includes(q));
+  document.getElementById('count').innerText=f.length+" COUNTRIES FOUND";
+  document.getElementById('list').innerHTML=f.map(x=>`<div class="card" onclick="ask('${x[0]}','${x[1]}')"><div style="display:flex;align-items:center"><span class="flag">${x[0]}</span><div><b>${x[1]}</b><br><small>Tap to get number → WhatsApp</small></div></div><span>›</span></div>`).join('');
+}
+function ask(flag, country){
+  let msg = MESSAGE_COUNTRY.replaceAll("{flag}", flag).replaceAll("{country}", country);
+  window.open(`https://wa.me/${MY_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+function contactUs(){
+  window.open(`https://wa.me/${MY_NUMBER}?text=${encodeURIComponent(MESSAGE_CONTACT)}`, "_blank");
+}
 function checkCode(){
   let country=document.getElementById('country').value;
-  let c=document.getElementById('code').value.trim();
-  let msg=document.getElementById('msg');
-  if(!country){msg.style.color="#ff8a8a";msg.textContent="Please select your country first.";return;}
-  if(!c){msg.style.color="#ff8a8a";msg.textContent="Please enter your access code.";return;}
-  if(c==="FIRE123"){msg.style.color="#00e676";msg.textContent="Welcome bro! You selected "+country+" 🔥";}
-  else{msg.style.color="#ff8a8a";msg.textContent="Wrong code. Contact us on WhatsApp.";}
+  let c=document.getElementById('code').value.trim().toUpperCase();
+  let msgEl=document.getElementById('msg');
+  if(!country){ msgEl.style.color="#ff8a8a"; msgEl.textContent="Please select your country first."; return; }
+  if(!c){ msgEl.style.color="#ff8a8a"; msgEl.textContent="Please enter your access code."; return; }
+  if(MY_CODES.includes(c)){
+    msgEl.style.color="#00e676"; msgEl.textContent="✅ Welcome bro! Code correct for "+country+" 🔥";
+    let flagObj = COUNTRIES.find(x=>x[1]===country);
+    setTimeout(()=> ask(flagObj?flagObj[0]:"🌍", country), 600);
+  } else {
+    msgEl.style.color="#ff8a8a"; msgEl.textContent="❌ Wrong code. Tap CONTACT US to get a code from COOLGUY.";
+  }
 }
+render();
 </script>
 </body>
-  </html>
+</html>
