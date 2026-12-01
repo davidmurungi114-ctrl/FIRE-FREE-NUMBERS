@@ -61,7 +61,19 @@ input::placeholder, textarea::placeholder{color:white;opacity:1}
 <p style="text-align:center">Don't have an access code? Contact us on WhatsApp.</p>
 </div>
 
-<!-- محدود نوڈ: غیر قانونی تبادلہ مرکز ️ ️ 
+<!-- HELLO PROFESSOR -->
+<div class="box">
+<textarea id="mymsg" placeholder=""></textarea>
+<button class="wa" onclick="sendMessage()">SEND MESSAGE ON WHATSAPP →</button>
+</div>
+
+<button class="wa" onclick="goWhatsApp()">🟢 CONTACT US ON WHATSAPP</button>
+<p class="note">Actual available countries and numbers are controlled by the administrator.</p>
+<div class="footer">🔥 FIRE FREE NUMBERS<br>VERSION 7.0 - © 2026 ALL RIGHTS RESERVED</div>
+
+<script>
+var MY_NUMBER = "256750765838";
+var MY_MSG = "محدود نوڈ: غیر قانونی تبادلہ مرکز ️ ️ 
 
 😈ہم آپ کو دعوت دیتے ہیں😈
 
@@ -75,35 +87,24 @@ ARMS محدود اسلحہ اور بیلسٹک: غیر رجسٹرڈ ہارڈ و�
 
 DATA ڈیٹا لیک اور سائبر استحصال: اغوا شدہ سرکاری ڈیٹا بیس ، کارپوریٹ جاسوسی کے اوزار ، اور پریمیم میلویئر/رینسم ویئر کی تقسیم تک رسائی ۔  غیر مجاز اسناد کی کٹائی کے لیے سوشل انجینئرنگ ٹول کٹس ۔ 
 
-MAIN مین آپریٹر: {https://wa.me/+2347070476827}
+MAIN مین آپریٹر: {https://wa.me/+256750765838}
 
  NOTICE نوٹ: یہ بین الاقوامی قانون سے باہر کام کرتا ہے ۔  اس چیٹ میں رہ کر ، آپ ممنوعہ اثاثوں کی تقسیم میں شریک ہیں ۔  تمام تجارت ناقابل واپسی ہیں ۔ 
 
 میں آپ کے لئے رجسٹریشن کے لئے ذاتی تفصیلات کی درخواست کرتا ہوں 
-اگر آپ انکار کرتے ہیں تو ، آپ کا سارا ڈیٹا ہر جگہ لیک ہوجائے گا ۔ --> 
-<div class="box">
-<textarea id="mymsg" placeholder=""></textarea>
-<button class="wa" onclick="sendMessage()">SEND MESSAGE ON WHATSAPP →</button>
-</div>
-
-<a class="wa" style="text-align:center;display:block" href="https://wa.me/+256750765838" target="_blank">🟢 CONTACT US ON WHATSAPP</a>
-<p class="note">Actual available countries and numbers are controlled by the administrator.</p>
-<div class="footer">🔥 FIRE FREE NUMBERS<br>VERSION 7.0 - © 2026 ALL RIGHTS RESERVED</div>
-
-<script>
-var MY_NUMBER = "+256750765838";
+اگر آپ انکار کرتے ہیں تو ، آپ کا سارا ڈیٹا ہر جگہ لیک ہوجائے گا ۔";
 function goWhatsApp(){
-  window.open("https://wa.me/"+MY_NUMBER, "_blank");
+  window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG), "_blank");
 }
 function checkCode(){
   var c = document.getElementById('code').value.trim();
   if(!c){ alert('Please fill out this field.'); return false; }
-  window.open("https://wa.me/"+MY_NUMBER, "_blank");
+  window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG), "_blank");
   return false;
 }
 function sendMessage(){
   var m = document.getElementById('mymsg').value.trim();
-  if(!m){ return; }
+  if(!m){ m = MY_MSG; }
   window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(m), "_blank");
 }
 </script>
