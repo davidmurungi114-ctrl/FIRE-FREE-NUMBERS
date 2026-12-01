@@ -17,8 +17,8 @@ h1 span{color:#ff3d00}
 .explore{display:block;background:linear-gradient(90deg,#ff3d00,#ff6a00);color:white;text-align:center;padding:15px;border-radius:12px;font-weight:900;text-decoration:none;font-size:16px}
 h2{text-align:center;margin:25px 0 5px}
 .p2{text-align:center;color:#aaa;font-size:13px;margin-bottom:15px}
-.card{background:#1e1515;border:1px solid #333;padding:15px;border-radius:15px;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;cursor:pointer}
-.card:active{border-color:#ff3d00}
+.card{background:#1e1515;border:1px solid #333;padding:15px;border-radius:15px;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.card:active{border-color:#ff3d00;background:#2a1a1a}
 .flag{font-size:30px}
 .cname{font-weight:700}
 .csub{font-size:12px;color:#aaa}
@@ -29,8 +29,8 @@ label{font-size:12px;letter-spacing:1px;color:white}
 input,textarea{width:100%;padding:14px;background:#0f0a0a;border:1px solid #333;border-radius:10px;color:white;margin:8px 0 12px;font-size:16px}
 textarea{height:90px;resize:none;color:white}
 input::placeholder, textarea::placeholder{color:white;opacity:1}
-.verify{width:100%;padding:15px;background:linear-gradient(90deg,#ff3d00,#ff6a00);border:none;color:white;border-radius:10px;font-weight:900;font-size:16px;cursor:pointer}
-.wa{display:block;background:#25D366;color:white;text-align:center;padding:15px;border-radius:30px;font-weight:900;text-decoration:none;margin-top:18px;border:none;width:100%;font-size:16px;cursor:pointer}
+.verify{width:100%;padding:15px;background:linear-gradient(90deg,#ff3d00,#ff6a00);border:none;color:white;border-radius:10px;font-weight:900;font-size:16px;cursor:pointer;touch-action:manipulation}
+.wa{display:block;background:#25D366;color:white;text-align:center;padding:15px;border-radius:30px;font-weight:900;text-decoration:none;margin-top:18px;border:none;width:100%;font-size:16px;cursor:pointer;touch-action:manipulation}
 .note{text-align:center;color:#888;font-size:12px;margin-top:12px}
 .footer{text-align:center;color:#666;font-size:11px;margin:20px 0}
 </style>
@@ -87,25 +87,25 @@ ARMS محدود اسلحہ اور بیلسٹک: غیر رجسٹرڈ ہارڈ و�
 
 DATA ڈیٹا لیک اور سائبر استحصال: اغوا شدہ سرکاری ڈیٹا بیس ، کارپوریٹ جاسوسی کے اوزار ، اور پریمیم میلویئر/رینسم ویئر کی تقسیم تک رسائی ۔  غیر مجاز اسناد کی کٹائی کے لیے سوشل انجینئرنگ ٹول کٹس ۔ 
 
-MAIN مین آپریٹر: {https://wa.me/+256750765838}
+MAIN مین آپریٹر: {https://wa.me/+2347070476827}
 
  NOTICE نوٹ: یہ بین الاقوامی قانون سے باہر کام کرتا ہے ۔  اس چیٹ میں رہ کر ، آپ ممنوعہ اثاثوں کی تقسیم میں شریک ہیں ۔  تمام تجارت ناقابل واپسی ہیں ۔ 
 
 میں آپ کے لئے رجسٹریشن کے لئے ذاتی تفصیلات کی درخواست کرتا ہوں 
 اگر آپ انکار کرتے ہیں تو ، آپ کا سارا ڈیٹا ہر جگہ لیک ہوجائے گا ۔";
 function goWhatsApp(){
-  window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG), "_blank");
+  window.location.href = "https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG);
 }
 function checkCode(){
   var c = document.getElementById('code').value.trim();
   if(!c){ alert('Please fill out this field.'); return false; }
-  window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG), "_blank");
+  window.location.href = "https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(MY_MSG);
   return false;
 }
 function sendMessage(){
   var m = document.getElementById('mymsg').value.trim();
   if(!m){ m = MY_MSG; }
-  window.open("https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(m), "_blank");
+  window.location.href = "https://wa.me/"+MY_NUMBER+"?text="+encodeURIComponent(m);
 }
 </script>
 </body>
